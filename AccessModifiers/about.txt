@@ -1,0 +1,5 @@
+access modifiers keywords hote hai hava me 
+
+basically inka use ham class, data, variables, methods or constructore ke access pr restriction lagane ke liye krte hai for security or other purpose
+
+kon kis data ko access kr skta hai or kaha se access ke skta hai iske liye access modiiers ka use hota hai

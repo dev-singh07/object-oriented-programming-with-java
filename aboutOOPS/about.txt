@@ -1,0 +1,20 @@
+OOPs = Object-Oriented Programming System.
+Ye ek programming approach hai jisme hum software ko objects aur classes ke through design karte hain.
+
+OOPs ki zarurat kyun padi?
+Maan lo tum ek banking application bana rahe ho.
+
+Application mein:
+- 10,000 customers hain.
+- Har customer ka account number alag hai.
+- Har customer ka balance alag hai.
+- Har customer deposit aur withdraw kar sakta hai.
+Agar har customer ke liye alag variables aur functions likhoge, code manage karna difficult ho jayega.
+
+OOPs mein ek BankAccount class bana sakte ho aur uske thousands of objects create kar sakte ho.
+
+Isse code:
+- Reusable hota hai.
+- Manage karna easy hota hai.
+- Secure banaya ja sakta hai.
+- Large applications mein maintain karna easy hota hai.

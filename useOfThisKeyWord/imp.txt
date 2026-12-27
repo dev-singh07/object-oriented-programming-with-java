@@ -1,0 +1,11 @@
+Q3. Can we use this inside a static method?
+
+No. Static methods belong to the class, not to a particular object. Therefore, this cannot be used directly inside a static context.
+--------------------------------------------------------------------------------------------------
+Q4. What is the difference between this and this()?
+
+this	                                            this()
+                                             
+Refers to current object	                         Calls another constructor
+Accesses instance members	                         Performs constructor chaining
+Used in methods and constructors	                 Used only inside constructors

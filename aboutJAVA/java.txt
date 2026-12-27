@@ -1,0 +1,24 @@
+java is a high level language 
+java is object oreiented labguage
+java is a plateform independent language
+
+high level language human readable hoti hai , jabki low level language harware ke karreb  hoti hai .
+
+high-level language=> java,python,javascript,c,c++,c#,ruby and kotlin
+
+low-level language => machine level(0 || 1), assembly (symbol) bali lngs
+
+-----------------------------------------------------------------------
+c  lang me ham prohrams ko functione me devide kr dete hai 
+c++ me ham program ko function or oops ki help se bhi likh skte hai
+
+java me ham program ko classes or objects ki help se hi likhte hai , code ka structure hi classes or objects se bnta hai
+-------------------------------------------------------------------------------
+java is a plateform independent language=> kiuki java ko source code (hello.java) direct compile nhi hota , ye phle (javac) ki help se byte code me badlata hai ye kaam java compiler krta hai or uske baad ye bytecode kisee bhi system pe run krege with the help of java virtual machine
+----------------------------------------------------------------------------------
+POINTERS=>Java mein pointers kyun nahi hain?
+Java mein C/C++ jaise directly accessible pointers nahi hote.
+
+Java references use karta hai, jinke through hum objects ko access karte hain.
+------------------------------------------------------------------------------------
+
